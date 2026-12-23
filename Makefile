@@ -1,6 +1,3 @@
-RESUME=resume.xtx
-
 compile:
-	latexmk -xelatex ${RESUME}
-	latexmk -c ${RESUME}
-
+	nix build
+	install -m 644 result resume.pdf

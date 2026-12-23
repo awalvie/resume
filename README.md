@@ -1,13 +1,9 @@
 # my résumé
 
 ## Building
-Install `texlive` to build.
+You need [Nix](https://nixos.org) with flakes.
 
 ```console
-$ latexmk -pdf resume.tex
-$ latexmk -c
+$ make          # build resume.pdf
+$ nix develop   # a shell with latexmk and the fonts
 ```
-
-
-
-
