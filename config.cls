@@ -29,7 +29,7 @@
 \definecolor{subheadings}{HTML}{333333}
 
 % Set main fonts
-\defaultfontfeatures{Mapping=tex-text}
+\defaultfontfeatures{Mapping=tex-text,RawFeature={-calt}}
 \setmainfont[Color=primary]{Inter-Regular}
 \setsansfont[Scale=MatchLowercase,Mapping=tex-text]{Inter-Light}
 
@@ -68,8 +68,8 @@ Last Updated on
 \scshape\fontspec{Inter-Bold}\fontsize{16pt}{24pt}\selectfont \raggedright\uppercase}{} {0em}{}
 
 % Subeadings command
-\titleformat{\subsection}{\color{subheadings}
-\fontspec{Inter-Regular}\fontsize{12pt}{12pt}\selectfont\bfseries\uppercase}{}{0em}{}
+\titleformat{\subsection}{\color{headings}
+\fontspec{Inter-Regular}\fontsize{10pt}{12pt}\selectfont}{}{0em}{}
 \titlespacing{\subsection}{0pt}{\parskip}{-\parskip}
 \titlespacing{\subsubsection}{0pt}{\parskip}{-\parskip}
 \newcommand{\runsubsection}[1]{
@@ -83,6 +83,9 @@ Last Updated on
 
 % Section seperators command
 \newcommand{\sectionsep}[0]{\vspace{8pt}}
+
+% Project bullet command: repository, description
+\newcommand{\project}[2]{\item \href{https://github.com/awalvie/#1}{\renewcommand{\ULdepth}{1.8pt}\uline{#1}}: #2}
 
 % Bullet Lists with fewer gaps command
 \newenvironment{tightemize}{\vspace{-\topsep}\begin{itemize}\itemsep1pt \parskip0pt \parsep0pt}{\end{itemize}\vspace{-\topsep}}

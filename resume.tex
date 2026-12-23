@@ -27,31 +27,15 @@
 \begin{minipage}[t]{0.33\textwidth}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     EDUCATION
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-\section{Education}
-
-\subsection{Nirma University}
-\descript{Bachelor of Technology}
-\location{Jul 2017 | Ahmedabad, IN}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     TALKS
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-\section{TALKS}
-	\renewcommand{\ULdepth}{1.8pt}
-	\href{https://www.youtube.com/watch?v=GFUpXhft8zA}{\uline{Building Containers from Scratch}}
-	\href{https://www.youtube.com/watch?v=oWoKy3Zjai0}{\uline{Effective Terminal Session Management}}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     LINKS
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \section{Links}
-Github: \href{https://github.com/awalvie}{\bf @awalvie} \\
-LinkedIn:  \href{https://www.linkedin.com/in/vishesh-agrawal}{\bf @vishesh-agrawal} \\
+	\renewcommand{\ULdepth}{1.8pt}
+GitHub: \href{https://github.com/awalvie}{\uline{@awalvie}} \\
+LinkedIn:  \href{https://www.linkedin.com/in/vishesh-agrawal}{\uline{@vishesh-agrawal}}
+
+\sectionsep
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     SKILLS
@@ -59,35 +43,56 @@ LinkedIn:  \href{https://www.linkedin.com/in/vishesh-agrawal}{\bf @vishesh-agraw
 
 \section{Skills}
 
-\vspace{\topsep}
 \subsection{Programming}
-Python \textbullet{} Go \textbullet{} C
+Go \textbullet{} Python \textbullet{} C
 
 \vspace{\topsep}
-\subsection{Cloud Providers}
-GCP \textbullet{} AWS
+\subsection{Systems}
+Linux \textbullet{} Kubernetes \textbullet{} Talos \\
+Slurm \textbullet{} Proxmox \textbullet{} Nix
 
 \vspace{\topsep}
-\subsection{Kubernetes}
-Helm \textbullet{} Kustomize \\
-Coredns \textbullet{} Calico \textbullet{} Kyverno \\
-Cert-Manager \textbullet{} Nginx \\
-Falco \textbullet{} ArgoCD \\
-Nexus \textbullet{} Chartmuseum \\
-Spinnaker \textbullet{} Ceph \\
-% cert-manager \textbullet{} nginx \\
-% cert-manager \textbullet{} nginx \\
+\subsection{Hardware}
+FPGAs \textbullet{} JTAG \textbullet{} Jetson \textbullet{} GPUs
 
 \vspace{\topsep}
-\subsection{Tech}
-Prometheus \textbullet{} Grafana \\
-Vault \textbullet{} RabbitMQ \textbullet{} Redis \\
-Spinnaker \textbullet{} ArgoCD \textbullet{} JenkinsX \\
-Tailscale \textbullet{} InfluxDB \\
-Redis \textbullet{} RabbitMQ \\
-PostgreSQL \textbullet{} PGPool \\
-PGBouncer \textbullet{} Replicated \\
-Cloudflare \\
+\subsection{Security \& Network}
+Cilium \textbullet{} Kyverno \textbullet{} Falco \\
+Teleport \textbullet{} Tailscale \textbullet{} Vault
+
+\vspace{\topsep}
+\subsection{Automation}
+Ansible \textbullet{} OpenTofu \textbullet{} Argo CD
+
+\vspace{\topsep}
+\subsection{Observability}
+Prometheus \textbullet{} Grafana \textbullet{} Loki
+
+\vspace{\topsep}
+\subsection{Cloud \& Data}
+GCP \textbullet{} AWS \textbullet{} PostgreSQL
+
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     TALKS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{TALKS}
+	\href{https://www.youtube.com/watch?v=GFUpXhft8zA}{\uline{Building Containers from Scratch}} \\[5pt]
+	\href{https://www.youtube.com/watch?v=oWoKy3Zjai0}{\uline{Terminal Session Management}}
+
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EDUCATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Education}
+
+\runsubsection{Nirma University} \\
+\descript{Bachelor of Technology}
+\location{2017 – 2021 | Ahmedabad, IN}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
@@ -103,41 +108,38 @@ Cloudflare \\
 %     EXPERIENCE
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+\section{About}
+{\raggedright I build and secure infrastructure, from physical servers to Kubernetes clusters. I've spent the past 5 years making sure it works, and learning how it doesn't along the way.\par}
+\sectionsep
+
 \section{Experience}
 \runsubsection{Zivid AS}
 \descript{| Software Engineer }
 \location{Sep 2023 – Present | Oslo, Norway}
 \vspace{\topsep} % Hacky fix for awkward extra vertical space
 \begin{tightemize}
-\item End-to-end bare-metal infrastructure monitoring
-\item Manage Github Actions for CI/CD
-\item Migrate to self-hosted bare-metal k8s for running Actions Runner Controller and internal services
-\item Tech: Python, Github Actions, Bare-Metal
+\item Wrote ephemeral CI: stateless Go controller, single-use runners
+\item Container build and runtime tooling: BuildKit, cgroup limits, cache GC
+\item In-house fleet on Talos Linux: immutable, API-managed Kubernetes
+\item On-prem servers: hardware upkeep, Proxmox, HA PostgreSQL, etcd
+\item Bare-metal provisioning: experiments with MAAS and IPMI
+\item Cross-hardware debugging: GPUs, networking, hardware-in-the-loop
+\item Infrastructure as code (IaC): Ansible across Linux, Windows and ARM
+\item CI observability: job dependency graphs, queue latency, saturation
+\item Monorepo merge pipeline: batched queue, staged pre-merge testing
 \end{tightemize}
 \sectionsep
 
 \runsubsection{DeepSource (YC W20)}
 \descript{| Site Reliability Engineer II }
-\location{Jun 2021 - June 2023 | Bangalore, India}
+\location{Jun 2021 – Jun 2023 | Bangalore, India}
 \begin{tightemize}
-\item Teleport over Tailscale for secure GCP Cluster Access
-\item K8s cluster maintenance, upgrades and security hardening
-\item CI with ArgoCD, GH Actions
-\item DeepSource Enterprise Server with Replicated
-\item GCP resource management and upkeep (GKE, GCR, VPC etc.)
-% \item Migrate CI from JenkinsX to GitHub Self Hosted Runners
-% \item Setup Teleport for zero trust secure access to infrastructure
-% \item Harden cluster to block network egress with kyverno
-% \item Performed zero downtime migration of DeepSource's production database
-% \item Internal security tooling and practices to achieve SOC2
-% % \item Migrated deepsource.io $\rightarrow$ deepsource.com
-% \item Maintained CI/CD pipelines in JenkinsX, Tekton, Ceph and Spinnaker
-% \item Live migrated production k8s cluster to GCP's Dataplane V2 with Velero
-% \item Vault for secret management and credential rotation
-% \item Automated local dev setup of DeepSource's primary backend with Ansible
-% \item Tailscale on Kubernetes as the primary internal VPN
-% \item Maintained and improved DeepSource Enterprise Server
-\item Tech: K8s, GCP, Tailscale, Prometheus, Vault, Teleport etc.
+\item Production Kubernetes on GCP: upgrades, hardening, live migration
+\item Zero-downtime migration of the production database
+\item Cluster egress locked down: network policies managed by Kyverno
+\item Zero-trust access to production with Teleport and Tailscale
+\item Secret management and credential rotation with Vault
+\item Security tooling and practices for SOC 2 compliance
 \end{tightemize}
 \sectionsep
 
@@ -145,10 +147,16 @@ Cloudflare \\
 \descript{| DevOps Intern }
 \location{Jan 2021 – Jun 2021 | Remote}
 \begin{tightemize}
-\item Setup monitoring using AWS, Ansible, Prometheus, Alertmanager, Grafana.
-\item Wrote a wrapper to push metrics to Prometheus in Golang
-\item Setup logging using Loki and Promtail
-\item Tech: Prometheus, Ansible, NSQ, Go
+\item Monitoring on AWS with Prometheus, Alertmanager and Grafana
+\item Centralised logging with Loki and Promtail
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Inventum}
+\descript{| Engineering Intern }
+\location{May 2019 – Jun 2019}
+\begin{tightemize}
+\item Linux distribution for a router, built with Linux From Scratch
 \end{tightemize}
 \sectionsep
 
@@ -158,33 +166,17 @@ Cloudflare \\
 
 \section{Projects}
 
-\runsubsection{\href{https://github.com/awalvie/recall}{recall}}
-\descript{| Go }
-\begin{tightemize}
-\item  Send recurring emails about friends you should stay in touch with.
+\vspace{\topsep}
+\begin{tightemize}\normalsize
+\project{slurmtui}{Terminal UI for managing Slurm clusters}
+\project{agents}{Custom skills for day-to-day work}
+\project{dovetail}{Terminal viewer for PostgreSQL and SQLite schemas}
+\project{tengi}{Unix shell with redirection and background jobs}
+\project{sersim}{HTTP server on POSIX sockets}
+\project{dotfiles}{Reproducible Linux and macOS setup}
+\project{passion}{Self-hosted training log for climbers}
+\project{gripswap}{3D-printable hangboard with swappable grips}
 \end{tightemize}
-\sectionsep
-
-\runsubsection{\href{https://github.com/awalvie/go-blender}{go-blender}}
-\descript{| Go }
-\begin{tightemize}
-\item Static Site Generator for awalvie.me
-\end{tightemize}
-\sectionsep
-
-\runsubsection{\href{https://github.com/awalvie/tengi}{tengi}}
-\descript{| C }
-\begin{tightemize}
-\item A minimal POSIX shell written in C
-\end{tightemize}
-\sectionsep
-
-\runsubsection{\href{https://github.com/awalvie/sersim}{sersim}}
-\descript{| C }
-\begin{tightemize}
-\item HTTP Server written in C
-\end{tightemize}
-\sectionsep
 
 \end{minipage}
 \end{document}  \documentclass[]{article}
